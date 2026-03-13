@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chef-gold: #D4AF37;
+  --color-chef-dark: #1A1C1E;      /* Gris más claro para mejor contraste */
+  --color-chef-card: #444444;      /* Tarjetas más visibles */
+  --color-chef-muted: #A1A1AA;
+  --font-serif: "Playfair Display", serif;
+}
+
+:root {
+  background-color: var(--color-chef-dark);
+  color: white;
+}
